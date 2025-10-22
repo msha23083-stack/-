@@ -1,0 +1,115 @@
+/* ベース設定 */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Noto Sans JP', sans-serif;
+  background-color: #1e1e2f;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* コンテナ */
+.container {
+  padding: 20px;
+}
+
+/* カードスタイル */
+.card {
+  background-color: #2a2a40;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* プロフィール画像 */
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #5bc0de;
+  margin-bottom: 20px;
+}
+
+/* テキスト */
+h1 {
+  font-size: 2em;
+  margin: 0;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 1.2em;
+  color: #bbbbcc;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 1em;
+}
+
+.info {
+  margin-top: 20px;
+}
+
+/* ソーシャルリンク */
+.social-links {
+  margin-top: 30px;
+}
+
+.social-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #5bc0de;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #ffffff;
+}
+
+/* アニメーション */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+      opacity: 1;
+  }
+}
+
+/* レスポンシブ */
+@media (max-width: 600px) {
+  .card {
+      padding: 20px;
+  }
+
+  h1 {
+      font-size: 1.6em;
+  }
+
+  h2 {
+      font-size: 1em;
+  }
+
+  .profile-img {
+      width: 100px;
+      height: 100px;
+  }
+}
